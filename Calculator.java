@@ -18,10 +18,11 @@ public class Calculator extends JFrame implements ActionListener {
 
         // Дисплей
         display = new JTextField("0");
-        display.setFont(new Font("Arial", Font.BOLD, 32));
+        display.setFont(new Font("Helvetica Neue", Font.BOLD, 32));
         display.setHorizontalAlignment(JTextField.RIGHT);
         display.setEditable(false);
         display.setBackground(Color.WHITE);
+        display.setPreferredSize(new Dimension(450, 100)); // Увеличиваем высоту дисплея
         add(display, BorderLayout.NORTH);
 
         // Панель кнопок
@@ -39,7 +40,7 @@ public class Calculator extends JFrame implements ActionListener {
 
         for (String text : buttons) {
             JButton button = new JButton(text);
-            button.setFont(new Font("Arial", Font.BOLD, 20));
+            button.setFont(new Font("Helvetica Neue", Font.BOLD, 20));
             button.addActionListener(this);
             button.setFocusPainted(false);
 
